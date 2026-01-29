@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.content  {
+    font-family: 'Roboto', sans-serif;
+    
+    display: grid;
+    /*grid: "header header" 1fr
+    "menu_lateral main" 500px
+    / auto auto;*/
+    grid-template-columns: 218px 500px;
+    grid-template-rows: auto;
+    grid-template-areas: "menu_lateral main_content main_content main_content main_content";
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    flex-flow: horizontal;
+    padding: 0px 24px;
+    align-items: center center;
+}
+
+aside {
+    display: grid;
+    grid-template-columns: auto 130px;
+    grid-template-rows: repeat(10, 24px);
+    grid-area: menu_lateral;
+    place-items: start;
+    align-items: center;
+    top: 56px;
+    padding: 24px;
+    gap: 22px;
+}
+
+.main_content {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(4, 210px);
+    grid-template-rows: repeat(6, auto);
+    gap: 16px;
+    padding: 16px;
+    place-items: start;
+    align-items: start;
+    grid-template-areas:
+        "thumbnail thumbnail thumbnail"
+        "description description description"
+        "thumbnail thumbnail thumbnail"
+        "description description description"
+        "thumbnail thumbnail thumbnail"
+        "description description description";
+    
+}
+
+
+
